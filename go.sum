@@ -1,2 +1,4 @@
 github.com/puzpuzpuz/xsync/v4 v4.5.1 h1:now61jd6fUQeohOXOb5+lXwyc8CXSCN4Y43RTITVq30=
 github.com/puzpuzpuz/xsync/v4 v4.5.1/go.mod h1:VJDmTCJMBt8igNxnkQd86r+8KUeN1quSfNKu5bLYFQo=
+gitlab.com/go-extension/rand v0.0.0-20261128182600-756dfcfec01a h1:Vkc46ACHv41BCSSkEUQHzWKvn0eITfUAWRXg3wJWdxg=
+gitlab.com/go-extension/rand v0.0.0-20261128182600-756dfcfec01a/go.mod h1:nRmjyZOSF6N/6yuRl7ui9wKb1DjMX9ELGzOwELwWVSU=
